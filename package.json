@@ -1,7 +1,7 @@
 {
-  "name": "ahooks-dive",
+  "name": "fumadocs-template",
   "version": "0.1.0",
-  "description": "ahooks dive 是一个深入剖析 ahooks 源码与用法的文档站点，帮助开发者更好地理解和应用 ahooks",
+  "description": "A modern documentation website template built with Next.js and Fumadocs",
   "private": true,
   "packageManager": "pnpm@8.15.4",
   "type": "module",
@@ -10,11 +10,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/showlotus/ahooks-dive.git"
+    "url": "https://github.com/showlotus/fumadocs-template.git"
   },
-  "homepage": "https://github.com/showlotus/ahooks-dive",
+  "homepage": "https://github.com/showlotus/fumadocs-template",
   "bugs": {
-    "url": "https://github.com/showlotus/ahooks-dive/issues"
+    "url": "https://github.com/showlotus/fumadocs-template/issues"
   },
   "author": "showlotus",
   "license": "MIT",

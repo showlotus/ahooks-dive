@@ -28,7 +28,7 @@ export function useMode(): string | undefined {
 export default function Layout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en" className={inter.className} suppressHydrationWarning>
-      <title>ahooks dive</title>
+      <title>Fumadocs Template</title>
       <Body>
         <RootProvider
           search={{

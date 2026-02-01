@@ -29,14 +29,14 @@ const items = [
     value: undefined,
   },
   {
-    name: 'ahooks',
-    value: 'ahooks',
-    description: 'The ahooks docs',
+    name: 'English',
+    value: 'en',
+    description: 'The English docs',
   },
   {
-    name: 'extra',
-    value: 'extra',
-    description: 'The extra docs',
+    name: 'Chinese',
+    value: 'cn',
+    description: 'The Chinese docs',
   },
 ]
 
