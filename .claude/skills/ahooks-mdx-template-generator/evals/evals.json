@@ -1,0 +1,75 @@
+{
+  "evals": [
+    {
+      "eval_name": "simple-hook-template",
+      "prompt": "请为 useMount 创建一个 MDX 文档模板，遵循 useLatest 和 useMemoizedFn 的章节结构。",
+      "description": "Generate MDX template for a simple hook (useMount)",
+      "type": "template-generation",
+      "complexity": "simple",
+      "assertions": [
+        {
+          "name": "Has frontmatter",
+          "text": "Template includes YAML frontmatter with title and description"
+        },
+        {
+          "name": "Has LinkButtons",
+          "text": "Template includes two LinkButton components for ahooks docs and GitHub"
+        },
+        {
+          "name": "Has 用法 section",
+          "text": "Template includes ## 用法 section"
+        },
+        {
+          "name": "Has 源码 section",
+          "text": "Template includes ## 源码 section with prettier-ignore"
+        },
+        {
+          "name": "Has 解读 section",
+          "text": "Template includes ## 解读 section"
+        }
+      ]
+    },
+    {
+      "eval_name": "standard-hook-template",
+      "prompt": "请为 useLatest 创建一个标准型 MDX 文档模板，遵循项目的章节结构。",
+      "description": "Generate MDX template for a standard hook (useLatest)",
+      "type": "template-generation",
+      "complexity": "standard",
+      "assertions": [
+        {
+          "name": "Has all sections",
+          "text": "Template includes all five required sections"
+        },
+        {
+          "name": "Has ViewCode placeholder",
+          "text": "Template includes ViewCode component reference"
+        },
+        {
+          "name": "Has code block format",
+          "text": "Source code section uses proper code block format with title"
+        }
+      ]
+    },
+    {
+      "eval_name": "complex-hook-template",
+      "prompt": "请为 useMemoizedFn 创建一个复杂型 MDX 文档模板，包含所有章节和视觉元素。",
+      "description": "Generate MDX template for a complex hook (useMemoizedFn)",
+      "type": "template-generation",
+      "complexity": "complex",
+      "assertions": [
+        {
+          "name": "Has Callout placeholder",
+          "text": "Template includes Callout component placeholder"
+        },
+        {
+          "name": "Has tab group",
+          "text": "Template includes tab group for multiple code files"
+        },
+        {
+          "name": "Has code highlight directives",
+          "text": "Template includes [!code highlight] or [!code focus] directives"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "eval_id": 0,
+  "eval_name": "simple-hook-generation",
+  "prompt": "Create a documentation article for useMount hook. I need you to follow the established narrative style with source code explanation. Include the frontmatter, external links, usage example, full source code with highlighting, and progressive explanation.",
+  "assertions": [
+    {
+      "name": "Has proper frontmatter",
+      "text": "Article includes YAML frontmatter with title and description",
+      "passed": true,
+      "evidence": "File contains ---\ntitle: useMount\ndescription: 用于组件挂载时执行的 Hook\n---"
+    },
+    {
+      "name": "Has external links section",
+      "text": "Includes LinkButton components for official docs and GitHub source",
+      "passed": true,
+      "evidence": "File contains LinkButton components with URLs to ahooks docs and GitHub"
+    },
+    {
+      "name": "Has usage section",
+      "text": "Includes ViewCode component and brief description",
+      "passed": true,
+      "evidence": "File contains '组件挂载时执行。' and ViewCode component"
+    },
+    {
+      "name": "Has source code section",
+      "text": "Shows complete source code with prettier-ignore",
+      "passed": true,
+      "evidence": "File contains source code with {/* prettier-ignore */} directive"
+    },
+    {
+      "name": "Has explanation section",
+      "text": "Includes progressive explanation following simple hook pattern",
+      "passed": true,
+      "evidence": "File contains explanation section with '先是环境判断...' and core logic description"
+    }
+  ]
+}

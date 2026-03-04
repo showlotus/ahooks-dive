@@ -1,0 +1,107 @@
+{
+  "skill_name": "ahooks-doc-generator",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "simple-hook-generation",
+      "prompt": "Create a documentation article for useMount hook. I need you to follow the established narrative style with source code explanation. Include the frontmatter, external links, usage example, full source code with highlighting, and progressive explanation.",
+      "expected_output": "Complete MDX article for useMount hook following the established style with proper sections, code highlighting, and numbered explanations",
+      "assertions": [
+        {
+          "name": "Has proper frontmatter",
+          "text": "Article includes YAML frontmatter with title and description",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Has external links section",
+          "text": "Includes LinkButton components for official docs and GitHub source",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Has usage section",
+          "text": "Includes ViewCode component and brief description",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Has source code section",
+          "text": "Shows complete source code with prettier-ignore",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Has explanation section",
+          "text": "Includes progressive explanation following simple hook pattern",
+          "passed": false,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "complex-hook-generation",
+      "prompt": "Create a documentation article for useReactive hook. This is a complex hook that uses Proxy and requires helper function explanation. Follow the established narrative style with proper tab groups for observer and useReactive functions.",
+      "expected_output": "Complex MDX article with tab groups, helper function explanation first, then main function with numbered steps",
+      "assertions": [
+        {
+          "name": "Uses tab groups for related functions",
+          "text": "Observer and useReactive functions are in separate tabs",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Helper function explained first",
+          "text": "Observer function is explained before useReactive",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Has numbered explanations",
+          "text": "Code includes numbered comments with corresponding explanations",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Has complexity-appropriate structure",
+          "text": "Follows complex hook template with callout for dependencies",
+          "passed": false,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "eval_name": "standard-hook-generation",
+      "prompt": "Create a documentation article for useLatest hook. This hook demonstrates a common React closure problem. Use the problem-solution contrast template and show comparison between regular state and useLatest approaches.",
+      "expected_output": "Standard MDX article with problem-solution structure, comparison code blocks, and clear explanations of the closure issue",
+      "assertions": [
+        {
+          "name": "Has problem-solution structure",
+          "text": "Article follows problem-solution contrast template",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Shows comparison approaches",
+          "text": "Includes both regular state and useLatest examples",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Explains closure issue",
+          "text": "Clearly explains the React closure problem",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "name": "Uses focus highlighting",
+          "text": "Key lines are highlighted with focus markers",
+          "passed": false,
+          "evidence": ""
+        }
+      ]
+    }
+  ]
+}

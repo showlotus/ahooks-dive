@@ -18,7 +18,7 @@ function Input(props: { value?: string; onChange?: (value: string) => void }) {
   )
 }
 
-export default () => {
+export default function Demo() {
   const [state, setState] = useState<string>('')
   const clear = () => {
     setState('')
