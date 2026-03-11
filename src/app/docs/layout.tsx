@@ -2,7 +2,7 @@ import { DocsLayout } from 'fumadocs-ui/layouts/docs'
 import Image from 'next/image'
 import { getSection, source } from '@/lib/source'
 import { baseOptions } from '@/lib/layout.shared'
-import logo from '@/app/icon.png'
+import logo from '@/app/icon.svg'
 
 export default function Layout({ children }: LayoutProps<'/docs'>) {
   const base = baseOptions()
@@ -16,14 +16,14 @@ export default function Layout({ children }: LayoutProps<'/docs'>) {
         title: (
           <>
             <Image src={logo} alt="logo" width={20} height={20} />
-            <span className="font-medium in-[.uwu]:hidden max-md:hidden">ahooks dive</span>
+            <span className="font-medium in-[.uwu]:hidden max-md:hidden">Fumadocs Template</span>
           </>
         ),
       }}
       links={[
         {
           type: 'icon',
-          url: 'https://github.com/showlotus/ahooks-dive',
+          url: 'https://github.com/showlotus/fumadocs-template',
           label: 'github',
           text: 'Github',
           icon: (

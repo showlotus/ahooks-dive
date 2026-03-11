@@ -1,9 +1,15 @@
-import { defineConfig, globalIgnores } from 'eslint/config'
-import nextVitals from 'eslint-config-next/core-web-vitals'
+import { defineConfig, globalIgnores } from 'eslint/config';
+import nextVitals from 'eslint-config-next/core-web-vitals';
 
 const eslintConfig = defineConfig([
   ...nextVitals,
-  globalIgnores(['.dev/**', '.next/**', 'out/**', 'build/**', 'next-env.d.ts', 'content/**']),
-])
+  globalIgnores([
+    '.next/**',
+    'out/**',
+    'build/**',
+    'next-env.d.ts',
+    '.source/**',
+  ]),
+]);
 
-export default eslintConfig
+export default eslintConfig;

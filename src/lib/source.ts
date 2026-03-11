@@ -12,15 +12,14 @@ export const source = loader({
 })
 
 export function getSection(path: string | undefined) {
-  const defaultSection = 'ahooks'
-  if (!path) return defaultSection
+  if (!path) return 'en'
   const [dir] = path.split('/', 1)
-  if (!dir) return defaultSection
+  if (!dir) return 'en'
   return (
     {
-      ahooks: 'ahooks',
-      extra: 'extra',
-    }[dir] ?? defaultSection
+      cn: 'cn',
+      en: 'en',
+    }[dir] ?? 'en'
   )
 }
 
